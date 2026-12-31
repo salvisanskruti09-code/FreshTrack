@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Expiry Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>FreshTrack 🌿</h1>
+        <p>Smart Food Expiry Tracker</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome to FreshTrack!</h2>
+            <p>Track your food. Reduce waste. Stay fresh.</p>
+        </section>
+
+        <section class="summary">
+            <div class="card">
+                <h3>Total Items</h3>
+                <p id="totalItems">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Expiring Soon</h3>
+                <p id="expiringItems">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Expired Items</h3>
+                <p id="expiredItems">0</p>
+            </div>
+        </section>
+
+<section class="alert-section" id="alertSection">
+    <h2>Food Expiry Alerts 🔔</h2>
+    <div id="alertList">
+        <p>No expiry alerts right now!</p>
+    </div>
+</section>
+
+<section class="add-food">
+    <h2>Add New Food Item</h2>
+
+    <div class="form-group">
+        <label>Food Name</label>
+        <input type="text" id="foodName" placeholder="Enter food name">
+    </div>
+
+    <div class="form-group">
+        <label>Category</label>
+        <select id="foodCategory">
+            <option value="">Select category</option>
+            <option value="Dairy">Dairy</option>
+            <option value="Fruits">Fruits</option>
+            <option value="Vegetables">Vegetables</option>
+            <option value="Snacks">Snacks</option>
+            <option value="Other">Other</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Expiry Date</label>
+        <input type="date" id="expiryDate">
+    </div>
+
+    <button type="button" id="addFoodBtn">+ Add Food</button>
+    <button type="button" id="enableNotifications">
+    🔔 Enable Notifications
+</button>
+</section>
+
+        <section class="food-section">
+            <h2>My Food Items</h2>
+            <div class="filter-section">
+    <input
+        type="text"
+        id="searchFood"
+        placeholder="Search food..."
+    >
+
+    <select id="filterCategory">
+        <option value="">All Categories</option>
+        <option value="Dairy">Dairy</option>
+        <option value="Fruits">Fruits</option>
+        <option value="Vegetables">Vegetables</option>
+        <option value="Snacks">Snacks</option>
+        <option value="Other">Other</option>
+    </select>
+</div>
+            <div id="foodList">
+    <p>Your food inventory is empty.</p>
+</div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
